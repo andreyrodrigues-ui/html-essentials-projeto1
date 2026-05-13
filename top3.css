@@ -1,6 +1,6 @@
 body {
-  background-color: antiquewhite;
-  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #ede8d0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   color: black;
 }
 
@@ -16,7 +16,6 @@ header {
 
 header h1 {
   font-size: 36px;
- 
 }
 
 ul {
@@ -61,14 +60,6 @@ section {
   font-size: 20px;
 }
 
-.bandeira {
-  width: 10px;
-  height: 5px
-  border-radius: 5px;
-  display: flex;
-  align-items: center;
-}
-
 a[href] {
   text-decoration: none;
   color: white;
@@ -78,9 +69,47 @@ footer {
   background-color: #7d9ab3;
   color: white;
   width: 100%;
-  height: 300px;
+  height: 180px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  padding-bottom: 20px;
+  margin-top: 100px;
 }
 
 footer p {
- 
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 17px;
+}
+
+footer img {
+  height: 50px;
+  width: 50px;
+}
+
+footer ul {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+}
+
+.facebook img {
+  height: 35px;
+  width: 35px;
+}
+
+.bandeira img {
+  width: 40px;
+  height: 25px;
+  border-radius: 5px;
+}
+
+.bandeira {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px;
 }
